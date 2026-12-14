@@ -43,11 +43,11 @@
 >
 > RelayRouter の最新のお知らせ 5 件：
 >
+> - `2026-12-14 18:04 (UTC+8)` — モデルのアップロード：kling-image-v4、kling-image-v4-long
+> - `2026-12-14 11:25 (UTC+8)` — 通知：リソース調整のため、AWS-Claude-1AWS-Bedrock-1グループは一時的にオフラインです。ユーザーにはClaude-Code-1Claude-Code-2Claude-Code-3グループの使用をお勧めします。
 > - `2026-12-12 13:47 (UTC+8)` — モデルのアップロード：gpt-6.3-astra
 > - `2026-12-11 11:07 (UTC+8)` — モデルのアップロード：magi-2、新しいMagi-video-1グループ
 > - `2026-12-10 13:04 (UTC+8)` — 通知：モデル veo_3_1-fast、veo_3_1-components、veo_3_1 は販売終了しました。
-> - `2026-12-09 23:52 (UTC+8)` — モデルのアップロード：gemini-nano-banana-3
-> - `2026-12-09 18:44 (UTC+8)` — 通知：Volcengine-1Volcengine-2Volcengine-3Volcengine-image-1Volcengine-image-2は2026年12月10日0時にグループ名の変更を行います。変更が完了次第、プラットフォームのページが同期更新されます。既存の課金や呼び出しには影響ありませんので、変更後はオンライン表示を基準としてください。
 >
 > [RelayRouter ですべてのお知らせを見る →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

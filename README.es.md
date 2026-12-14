@@ -43,11 +43,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2026-12-14 18:04 (UTC+8)` — Publicación del modelo: kling-image-v4、kling-image-v4-long
+> - `2026-12-14 11:25 (UTC+8)` — Notificación: Debido a ajustes de recursos, AWS-Claude-1AWS-Bedrock-1 el grupo está temporalmente fuera de línea. Se recomienda a los usuarios usar Claude-Code-1Claude-Code-2Claude-Code-3 grupo.
 > - `2026-12-12 13:47 (UTC+8)` — Publicación del modelo: gpt-6.3-astra
 > - `2026-12-11 11:07 (UTC+8)` — Modelo disponible: magi-2, nuevo grupo Magi-video-1
 > - `2026-12-10 13:04 (UTC+8)` — Notificación: los modelos veo_3_1-fast, veo_3_1-components, veo_3_1 han sido retirados.
-> - `2026-12-09 23:52 (UTC+8)` — Publicación del modelo: gemini-nano-banana-3
-> - `2026-12-09 18:44 (UTC+8)` — Notificación: Volcengine-1Volcengine-2Volcengine-3Volcengine-image-1Volcengine-image-2 se realizará un ajuste de cambio de nombre de grupo el 10 de diciembre de 2026 a las 00:00 horas. Después de completar el cambio de nombre, la página de la plataforma se ac…
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
