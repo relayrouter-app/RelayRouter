@@ -43,11 +43,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-15 11:33 (UTC+8)` — 通知：kling-image-v4、kling-image-v4-long维护中，恢复等通知。
 > - `2026-12-14 18:04 (UTC+8)` — 模型上架：kling-image-v4、kling-image-v4-long
 > - `2026-12-14 11:25 (UTC+8)` — 通知：因资源调整，AWS-Claude-1AWS-Bedrock-1分组暂时下线。推荐用户使用Claude-Code-1Claude-Code-2Claude-Code-3分组。
 > - `2026-12-12 13:47 (UTC+8)` — 模型上架：gpt-6.3-astra
 > - `2026-12-11 11:07 (UTC+8)` — 模型上架：magi-2，新增Magi-video-1分组
-> - `2026-12-10 13:04 (UTC+8)` — 通知：模型 veo_3_1-fast、veo_3_1-components、veo_3_1 已下架。
 >
 > [进入 RelayRouter 查看全部公告 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
