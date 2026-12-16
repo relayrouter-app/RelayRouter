@@ -43,11 +43,11 @@
 >
 > RelayRouter 최신 공지 5개:
 >
+> - `2026-12-16 17:24 (UTC+8)` — 알림: Vertex-Gemini-1，Vertex-Gemini-2，Aistudio-Gemini-1，Aistudio-Gemini-2 그룹 가격이 베이징 시간 12월 16일 23:00에 조정됩니다. 자세한 내용은 모델 광장 변동을 참조하십시오.
+> - `2026-12-16 15:57 (UTC+8)` — 모델 배포: deepseek-v4.1-flash-1214
 > - `2026-12-15 11:33 (UTC+8)` — 공지: kling-image-v4, kling-image-v4-long 유지보수 중, 복구 등의 공지.
 > - `2026-12-14 18:04 (UTC+8)` — 모델 배포: kling-image-v4, kling-image-v4-long
 > - `2026-12-14 11:25 (UTC+8)` — 알림: 자원 조정으로 인해 AWS-Claude-1AWS-Bedrock-1 그룹이 일시적으로 오프라인 상태입니다. 사용자에게 Claude-Code-1Claude-Code-2Claude-Code-3 그룹 사용을 권장합니다.
-> - `2026-12-12 13:47 (UTC+8)` — 모델 배포: gpt-6.3-astra
-> - `2026-12-11 11:07 (UTC+8)` — 모델 상장: magi-2, 추가된 Magi-video-1 그룹
 >
 > [RelayRouter에서 모든 공지 보기 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

@@ -43,11 +43,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
+> - `2026-12-16 17:24 (UTC+8)` — Benachrichtigung: Vertex-Gemini-1, Vertex-Gemini-2, Aistudio-Gemini-1, Aistudio-Gemini-2 Die Gruppentarife werden am 16. Dezember um 23:00 Uhr nach Peking-Zeit angepasst. Weitere Informationen finden Sie in den Änderungen auf dem Modellplatz.
+> - `2026-12-16 15:57 (UTC+8)` — Modellveröffentlichung: deepseek-v4.1-flash-1214
 > - `2026-12-15 11:33 (UTC+8)` — Benachrichtigung: kling-image-v4, kling-image-v4-long wird gewartet, Wiederherstellung und weitere Benachrichtigungen.
 > - `2026-12-14 18:04 (UTC+8)` — Modellveröffentlichung: kling-image-v4, kling-image-v4-long
 > - `2026-12-14 11:25 (UTC+8)` — Benachrichtigung: Aufgrund von Ressourcenanpassungen sind die Gruppen AWS-Claude-1 und AWS-Bedrock-1 vorübergehend offline. Wir empfehlen den Nutzern, die Gruppen Claude-Code-1, Claude-Code-2 und Claude-Code-3 zu verwenden.
-> - `2026-12-12 13:47 (UTC+8)` — Modellveröffentlichung: gpt-6.3-astra
-> - `2026-12-11 11:07 (UTC+8)` — Modell bereitgestellt: magi-2, neue Magi-video-1 Gruppe
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
