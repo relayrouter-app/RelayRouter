@@ -43,11 +43,11 @@
 >
 > 5 pengumuman RelayRouter terbaru:
 >
+> - `2026-12-17 23:32 (UTC+8)` — Model launch: jev-1.16.0, and the official half-price promotion is synchronized until December 31.
+> - `2026-12-17 17:36 (UTC+8)` — Notice: The MJ-2 group is now online and the group price is consistent with MJ-3. Please adjust the group usage as soon as possible. The price for the MJ-3 group will be adjusted on December 18, 2026, at 10:00 AM. For details, please see the model square.
 > - `2026-12-17 17:21 (UTC+8)` — Notice: kling-image-v4 has synchronized official calls and billing, and is now available normally.
 > - `2026-12-17 15:21 (UTC+8)` — 🔔 📣 Notification: Year-End Carnival — Limited-Time Discounts on Domestic Text AI Models From December 17th 12:00 to December 24th 12:00, DeepSeek, Qwen, GLM, Kimi series models are available at a minimum of 45% off. Click the event entrance at the top of the …
 > - `2026-12-17 14:14 (UTC+8)` — Notification: Suno V6.1 Launch · New Features such as External Voice Types Suno V6.1 Launch: Two new versions added, chirp-v6-1 (better voice, cleaner separation, better control) and chirp-v6-1-wild (broader voice range, more variations). Supports generation,…
-> - `2026-12-17 11:47 (UTC+8)` — Notice: The kling-video-extend (video extension) feature is currently unavailable and will be removed starting today. The restoration time will be notified separately. Thank you for your understanding.
-> - `2026-12-16 17:24 (UTC+8)` — Notice: Vertex-Gemini-1, Vertex-Gemini-2, Aistudio-Gemini-1, Aistudio-Gemini-2 group prices will be adjusted on December 16 at 23:00 Beijing time. For details, see the model square changes.
 >
 > _Sumber belum menyediakan terjemahan Bahasa Indonesia; pengumuman ditampilkan dalam bahasa Inggris._
 >
