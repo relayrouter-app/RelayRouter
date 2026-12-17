@@ -43,11 +43,11 @@
 >
 > The latest 5 RelayRouter announcements:
 >
+> - `2026-12-17 17:21 (UTC+8)` — Notice: kling-image-v4 has synchronized official calls and billing, and is now available normally.
+> - `2026-12-17 15:21 (UTC+8)` — 🔔 📣 Notification: Year-End Carnival — Limited-Time Discounts on Domestic Text AI Models From December 17th 12:00 to December 24th 12:00, DeepSeek, Qwen, GLM, Kimi series models are available at a minimum of 45% off. Click the event entrance at the top of the …
+> - `2026-12-17 14:14 (UTC+8)` — Notification: Suno V6.1 Launch · New Features such as External Voice Types Suno V6.1 Launch: Two new versions added, chirp-v6-1 (better voice, cleaner separation, better control) and chirp-v6-1-wild (broader voice range, more variations). Supports generation,…
+> - `2026-12-17 11:47 (UTC+8)` — Notice: The kling-video-extend (video extension) feature is currently unavailable and will be removed starting today. The restoration time will be notified separately. Thank you for your understanding.
 > - `2026-12-16 17:24 (UTC+8)` — Notice: Vertex-Gemini-1, Vertex-Gemini-2, Aistudio-Gemini-1, Aistudio-Gemini-2 group prices will be adjusted on December 16 at 23:00 Beijing time. For details, see the model square changes.
-> - `2026-12-16 15:57 (UTC+8)` — Model Launch: deepseek-v4.1-flash-1214
-> - `2026-12-15 11:33 (UTC+8)` — Notice: kling-image-v4, kling-image-v4-long are under maintenance, notifications for recovery, etc.
-> - `2026-12-14 18:04 (UTC+8)` — Model Listing: kling-image-v4, kling-image-v4-long
-> - `2026-12-14 11:25 (UTC+8)` — Notice: Due to resource adjustments, AWS-Claude-1AWS-Bedrock-1 groups are temporarily offline. Users are recommended to use Claude-Code-1Claude-Code-2Claude-Code-3 groups.
 >
 > [Open RelayRouter to view all announcements →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

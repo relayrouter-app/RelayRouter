@@ -43,11 +43,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-17 17:21 (UTC+8)` — 通知：kling-image-v4已同步官方调用和计费，恢复正常可用。
+> - `2026-12-17 15:21 (UTC+8)` — 🔔 📣 通知：年终狂欢节——国产文本AI模型限时特惠来袭 于 12月17日12:00 — 12月24日12:00 截止，DeepSeek、Qwen、GLM、Kimi系列模型最低至 4.5 折，欢迎点击页面顶部活动入口参加！🎉
+> - `2026-12-17 14:14 (UTC+8)` — 通知：Suno V6.1 上线 · 外接音色等新功能上线 Suno V6.1 上线：新增 chirp-v6-1（人声更好、分轨更干净、更好控制）和 chirp-v6-1-wild（音色范围更广、变化更多）两个版本。生成、续写、分轨都支持。 新功能上线：外接音色（上传自己的声音生成音色后创作）、无限续 voice（音色失效时自动重建）、歌词生成 MV（需传 music_url）、按 URL 提升音质 / 转 MP3。具体价格见模型广场 suno_music_open。
+> - `2026-12-17 11:47 (UTC+8)` — 通知：kling-video-extend（视频延长）功能目前已无法使用，即日起下架，恢复时间另行通知，敬请谅解。
 > - `2026-12-16 17:24 (UTC+8)` — 通知：Vertex-Gemini-1，Vertex-Gemini-2，Aistudio-Gemini-1，Aistudio-Gemini-2分组价格将于北京时间12月16日23:00调整，详情见模型广场变动。
-> - `2026-12-16 15:57 (UTC+8)` — 模型上架：deepseek-v4.1-flash-1214
-> - `2026-12-15 11:33 (UTC+8)` — 通知：kling-image-v4、kling-image-v4-long维护中，恢复等通知。
-> - `2026-12-14 18:04 (UTC+8)` — 模型上架：kling-image-v4、kling-image-v4-long
-> - `2026-12-14 11:25 (UTC+8)` — 通知：因资源调整，AWS-Claude-1AWS-Bedrock-1分组暂时下线。推荐用户使用Claude-Code-1Claude-Code-2Claude-Code-3分组。
 >
 > [进入 RelayRouter 查看全部公告 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
