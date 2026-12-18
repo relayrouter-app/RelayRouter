@@ -43,11 +43,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
+> - `2026-12-18 09:41 (UTC+8)` — Benachrichtigung: Der Inferenzdienst nähert sich derzeit der Kapazitätsgrenze. Die Cloud-Maschinen werden in Kürze unseren Datenverkehr einschränken. Die Gruppe MJ-3 ist vorübergehend geschlossen, Wiederherstellung erfolgt nach Benachrichtigung.
 > - `2026-12-17 23:32 (UTC+8)` — Modellveröffentlichung: jev-1.16.0, und die offizielle 50%-Aktion bis zum 31. Dezember synchronisieren.
 > - `2026-12-17 17:36 (UTC+8)` — Benachrichtigung: MJ-2 Gruppe ist online und der Gruppenpreis ist identisch mit MJ-3. Bitte passen Sie die Nutzung der Gruppen so schnell wie möglich an. Der Preis der MJ-3 Gruppe wird am 18. Dezember 2026 um 10:00 Uhr angepasst. Weitere Details finden Sie au…
 > - `2026-12-17 17:21 (UTC+8)` — Benachrichtigung: kling-image-v4 hat die offizielle Nutzung und Abrechnung synchronisiert und ist wieder normal verfügbar.
 > - `2026-12-17 15:21 (UTC+8)` — 🔔 📣 Benachrichtigung: Jahresendfeier – Zeitlich begrenztes Angebot für inländische Text-AI-Modelle vom 17. Dezember 12:00 bis 24. Dezember 12:00. Die Modelle der Serien DeepSeek, Qwen, GLM und Kimi sind bis zu 45 % reduziert. Klicken Sie auf den Aktivitätslin…
-> - `2026-12-17 14:14 (UTC+8)` — Benachrichtigung: Suno V6.1 ist online · Neue Funktionen wie externe Klänge sind verfügbar Suno V6.1 ist online: Zwei neue Versionen wurden hinzugefügt: chirp-v6-1 (bessere Stimmen, sauberere Spuren, bessere Kontrolle) und chirp-v6-1-wild (größeres Klangspekt…
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
