@@ -43,11 +43,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2026-12-18 14:58 (UTC+8)` — Notificación: MJ-3 el grupo ha sido restaurado y el precio del grupo ha sido ajustado, para más detalles, consulte la plaza de modelos
+> - `2026-12-18 13:36 (UTC+8)` — Notificación: happywan-prime ha añadido oficialmente dos paquetes de generación de video 4K SDR y 4K HDR. Este sitio ha sincronizado la actualización oficial, para detalles de precios consulte la plaza de modelos.
 > - `2026-12-18 09:41 (UTC+8)` — Notificación: El servicio de inferencia está cerca de su límite de capacidad, las máquinas en la nube limitarán nuestro tráfico, el grupo MJ-3 se cerrará temporalmente, se reanudará con nueva notificación.
 > - `2026-12-17 23:32 (UTC+8)` — Modelo disponible: jev-1.16.0, y sincronizar la actividad oficial de mitad de precio hasta el 31 de diciembre.
 > - `2026-12-17 17:36 (UTC+8)` — Notificación: MJ-2 el grupo ha sido lanzado y el precio del grupo es el mismo que MJ-3, por favor ajuste el uso del grupo lo antes posible, el precio del grupo MJ-3 se ajustará el 18 de diciembre de 2026 a las 10:00 a.m., para más detalles consulte la plaza d…
-> - `2026-12-17 17:21 (UTC+8)` — Notificación: kling-image-v4 ha sincronizado las llamadas oficiales y la facturación, y ha vuelto a estar disponible normalmente.
-> - `2026-12-17 15:21 (UTC+8)` — 🔔 📣 Notificación: Festival de Fin de Año——Oferta limitada en modelos de IA de texto nacionales del 17 de diciembre a las 12:00 — 24 de diciembre a las 12:00. Los modelos de DeepSeek, Qwen, GLM y Kimi tienen descuentos de hasta el 45%. ¡Bienvenido a hacer clic…
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
