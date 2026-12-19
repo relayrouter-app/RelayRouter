@@ -43,11 +43,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
+> - `2026-12-19 11:56 (UTC+8)` — Modellveröffentlichung: gemini-helium
 > - `2026-12-18 14:58 (UTC+8)` — Benachrichtigung: MJ-3 Gruppe wurde wiederhergestellt und der Gruppenpreis wurde angepasst, Details finden Sie auf dem Modellplatz
 > - `2026-12-18 13:36 (UTC+8)` — Benachrichtigung: happywan-prime hat offiziell zwei neue Videoerzeugungspakete hinzugefügt: 4K SDR und 4K HDR. Diese Seite hat die offiziellen Updates synchronisiert. Für Preisinformationen siehe Modellplatz.
 > - `2026-12-18 09:41 (UTC+8)` — Benachrichtigung: Der Inferenzdienst nähert sich derzeit der Kapazitätsgrenze. Die Cloud-Maschinen werden in Kürze unseren Datenverkehr einschränken. Die Gruppe MJ-3 ist vorübergehend geschlossen, Wiederherstellung erfolgt nach Benachrichtigung.
 > - `2026-12-17 23:32 (UTC+8)` — Modellveröffentlichung: jev-1.16.0, und die offizielle 50%-Aktion bis zum 31. Dezember synchronisieren.
-> - `2026-12-17 17:36 (UTC+8)` — Benachrichtigung: MJ-2 Gruppe ist online und der Gruppenpreis ist identisch mit MJ-3. Bitte passen Sie die Nutzung der Gruppen so schnell wie möglich an. Der Preis der MJ-3 Gruppe wird am 18. Dezember 2026 um 10:00 Uhr angepasst. Weitere Details finden Sie au…
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
