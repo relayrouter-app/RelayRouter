@@ -43,11 +43,11 @@
 >
 > 5 pengumuman RelayRouter terbaru:
 >
+> - `2026-12-22 17:42 (UTC+8)` — Notice: Due to official risk control, the Claude-Code-3 group is temporarily offline. Users are recommended to use the Claude-Code-1 and Claude-Code-2 groups.
+> - `2026-12-22 17:32 (UTC+8)` — Model Launch: muse-video-2.0
 > - `2026-12-22 13:32 (UTC+8)` — Model Release: claude-opus-5-6, claude-sonnet-5-6
 > - `2026-12-22 10:17 (UTC+8)` — Model Launch: doubao-seedance-2-6-261215, added Seedance-3 group
 > - `2026-12-19 11:56 (UTC+8)` — Model Launch: gemini-helium
-> - `2026-12-18 14:58 (UTC+8)` — Notice: The group MJ-3 has been restored and the group price has been adjusted. For details, please see the model square.
-> - `2026-12-18 13:36 (UTC+8)` — Notice: happywan-prime official has added two video generation packages: 4K SDR and 4K HDR. This site has synchronized the official update; for price details, please see the model plaza.
 >
 > _Sumber belum menyediakan terjemahan Bahasa Indonesia; pengumuman ditampilkan dalam bahasa Inggris._
 >

@@ -43,11 +43,11 @@
 >
 > RelayRouter 최신 공지 5개:
 >
+> - `2026-12-22 17:42 (UTC+8)` — 공지: 공식적인 리스크 관리로 인해 Claude-Code-3 그룹이 일시적으로 오프라인 상태입니다. 사용자에게 Claude-Code-1 및 Claude-Code-2 그룹 사용을 권장합니다.
+> - `2026-12-22 17:32 (UTC+8)` — 모델 출시: muse-video-2.0
 > - `2026-12-22 13:32 (UTC+8)` — 모델 출시: claude-opus-5-6, claude-sonnet-5-6
 > - `2026-12-22 10:17 (UTC+8)` — 모델 출시: doubao-seedance-2-6-261215, 새로 추가된 Seedance-3 그룹
 > - `2026-12-19 11:56 (UTC+8)` — 모델 출시: gemini-helium
-> - `2026-12-18 14:58 (UTC+8)` — 공지: MJ-3 그룹이 복구되었으며 그룹 가격이 조정되었습니다. 자세한 내용은 모델 광장을 참조하세요.
-> - `2026-12-18 13:36 (UTC+8)` — 공지: happywan-prime 공식에서 4K SDR 및 4K HDR 두 가지 비디오 생성 패키지를 추가했습니다. 본 사이트는 공식 업데이트를 동기화하였으며, 가격 상세는 모델 광장을 참조하시기 바랍니다.
 >
 > [RelayRouter에서 모든 공지 보기 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
