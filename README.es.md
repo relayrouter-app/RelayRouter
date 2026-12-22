@@ -43,11 +43,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2026-12-22 13:32 (UTC+8)` — Modelo disponible: claude-opus-5-6, claude-sonnet-5-6
+> - `2026-12-22 10:17 (UTC+8)` — Modelo en línea: doubao-seedance-2-6-261215, nuevo grupo Seedance-3
 > - `2026-12-19 11:56 (UTC+8)` — Publicación del modelo: gemini-helium
 > - `2026-12-18 14:58 (UTC+8)` — Notificación: MJ-3 el grupo ha sido restaurado y el precio del grupo ha sido ajustado, para más detalles, consulte la plaza de modelos
 > - `2026-12-18 13:36 (UTC+8)` — Notificación: happywan-prime ha añadido oficialmente dos paquetes de generación de video 4K SDR y 4K HDR. Este sitio ha sincronizado la actualización oficial, para detalles de precios consulte la plaza de modelos.
-> - `2026-12-18 09:41 (UTC+8)` — Notificación: El servicio de inferencia está cerca de su límite de capacidad, las máquinas en la nube limitarán nuestro tráfico, el grupo MJ-3 se cerrará temporalmente, se reanudará con nueva notificación.
-> - `2026-12-17 23:32 (UTC+8)` — Modelo disponible: jev-1.16.0, y sincronizar la actividad oficial de mitad de precio hasta el 31 de diciembre.
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
