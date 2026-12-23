@@ -43,11 +43,11 @@
 >
 > RelayRouter の最新のお知らせ 5 件：
 >
+> - `2026-12-23 18:18 (UTC+8)` — モデルのアップロード：pixverse-video-v7、新しいPix-GL-2グループ
 > - `2026-12-22 17:42 (UTC+8)` — 通知：公式のリスク管理により、Claude-Code-3グループは一時的にオフラインです。ユーザーにはClaude-Code-1およびClaude-Code-2グループの使用を推奨します。
 > - `2026-12-22 17:32 (UTC+8)` — モデルのアップロード：muse-video-2.0
 > - `2026-12-22 13:32 (UTC+8)` — モデルのアップロード：claude-opus-5-6、claude-sonnet-5-6
 > - `2026-12-22 10:17 (UTC+8)` — モデルのアップロード：doubao-seedance-2-6-261215、新しいSeedance-3グループ
-> - `2026-12-19 11:56 (UTC+8)` — モデルのアップロード：gemini-helium
 >
 > [RelayRouter ですべてのお知らせを見る →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

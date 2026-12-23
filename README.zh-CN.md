@@ -43,11 +43,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-23 18:18 (UTC+8)` — 模型上架：pixverse-video-v7，新增Pix-GL-2分组
 > - `2026-12-22 17:42 (UTC+8)` — 通知：因官方风控，Claude-Code-3分组暂时下线，推荐用户使用Claude-Code-1，Claude-Code-2分组。
 > - `2026-12-22 17:32 (UTC+8)` — 模型上架：muse-video-2.0
 > - `2026-12-22 13:32 (UTC+8)` — 模型上架：claude-opus-5-6、claude-sonnet-5-6
 > - `2026-12-22 10:17 (UTC+8)` — 模型上架：doubao-seedance-2-6-261215，新增Seedance-3分组
-> - `2026-12-19 11:56 (UTC+8)` — 模型上架：gemini-helium
 >
 > [进入 RelayRouter 查看全部公告 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
