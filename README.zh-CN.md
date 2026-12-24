@@ -43,11 +43,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-24 15:23 (UTC+8)` — 模型下架：同步官方下架模型 gpt-5.6-sol、gpt-5.6-terra，涉及Codex-Gpt-1、Codex-Gpt-2、Codex-Gpt-3分组
 > - `2026-12-24 09:16 (UTC+8)` — 模型上架：kling-video-v4.5-preview
 > - `2026-12-23 18:18 (UTC+8)` — 模型上架：pixverse-video-v7，新增Pix-GL-2分组
 > - `2026-12-22 17:42 (UTC+8)` — 通知：因官方风控，Claude-Code-3分组暂时下线，推荐用户使用Claude-Code-1，Claude-Code-2分组。
 > - `2026-12-22 17:32 (UTC+8)` — 模型上架：muse-video-2.0
-> - `2026-12-22 13:32 (UTC+8)` — 模型上架：claude-opus-5-6、claude-sonnet-5-6
 >
 > [进入 RelayRouter 查看全部公告 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

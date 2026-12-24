@@ -43,11 +43,11 @@
 >
 > 5 pengumuman RelayRouter terbaru:
 >
+> - `2026-12-24 15:23 (UTC+8)` — Model Unavailable: Officially removed models gpt-5.6-sol, gpt-5.6-terra, involving Codex-Gpt-1, Codex-Gpt-2, Codex-Gpt-3 groups
 > - `2026-12-24 09:16 (UTC+8)` — Model Launch: kling-video-v4.5-preview
 > - `2026-12-23 18:18 (UTC+8)` — Model launch: pixverse-video-v7, added Pix-GL-2 group
 > - `2026-12-22 17:42 (UTC+8)` — Notice: Due to official risk control, the Claude-Code-3 group is temporarily offline. Users are recommended to use the Claude-Code-1 and Claude-Code-2 groups.
 > - `2026-12-22 17:32 (UTC+8)` — Model Launch: muse-video-2.0
-> - `2026-12-22 13:32 (UTC+8)` — Model Release: claude-opus-5-6, claude-sonnet-5-6
 >
 > _Sumber belum menyediakan terjemahan Bahasa Indonesia; pengumuman ditampilkan dalam bahasa Inggris._
 >
