@@ -43,11 +43,11 @@
 >
 > RelayRouter 최신 공지 5개:
 >
+> - `2026-12-24 09:16 (UTC+8)` — 모델 출시: kling-video-v4.5-preview
 > - `2026-12-23 18:18 (UTC+8)` — 모델 업로드: pixverse-video-v7, 새로운 Pix-GL-2 그룹 추가
 > - `2026-12-22 17:42 (UTC+8)` — 공지: 공식적인 리스크 관리로 인해 Claude-Code-3 그룹이 일시적으로 오프라인 상태입니다. 사용자에게 Claude-Code-1 및 Claude-Code-2 그룹 사용을 권장합니다.
 > - `2026-12-22 17:32 (UTC+8)` — 모델 출시: muse-video-2.0
 > - `2026-12-22 13:32 (UTC+8)` — 모델 출시: claude-opus-5-6, claude-sonnet-5-6
-> - `2026-12-22 10:17 (UTC+8)` — 모델 출시: doubao-seedance-2-6-261215, 새로 추가된 Seedance-3 그룹
 >
 > [RelayRouter에서 모든 공지 보기 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

@@ -43,11 +43,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
+> - `2026-12-24 09:16 (UTC+8)` — Modellveröffentlichung: kling-video-v4.5-vorschau
 > - `2026-12-23 18:18 (UTC+8)` — Modellveröffentlichung: pixverse-video-v7, neue Pix-GL-2 Gruppe
 > - `2026-12-22 17:42 (UTC+8)` — Benachrichtigung: Aufgrund von offiziellen Risikokontrollen ist die Gruppe Claude-Code-3 vorübergehend offline. Wir empfehlen den Nutzern, die Gruppen Claude-Code-1 und Claude-Code-2 zu verwenden.
 > - `2026-12-22 17:32 (UTC+8)` — Modellveröffentlichung: muse-video-2.0
 > - `2026-12-22 13:32 (UTC+8)` — Modellveröffentlichung: claude-opus-5-6, claude-sonnet-5-6
-> - `2026-12-22 10:17 (UTC+8)` — Modellveröffentlichung: doubao-seedance-2-6-261215, neue Seedance-3 Gruppe
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
