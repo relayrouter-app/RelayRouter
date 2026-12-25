@@ -43,11 +43,11 @@
 >
 > RelayRouter の最新のお知らせ 5 件：
 >
+> - `2026-12-25 15:06 (UTC+8)` — モデルのアップロード：omni-1.2-flash；新しいグループOmni-Video-1がオンライン
+> - `2026-12-25 11:44 (UTC+8)` — モデルのアップロード：doubao-seedance-2-6-flash-261215
 > - `2026-12-24 15:23 (UTC+8)` — モデルの非公開：公式のモデル gpt-5.6-sol、gpt-5.6-terra を非公開にしました。Codex-Gpt-1、Codex-Gpt-2、Codex-Gpt-3 グループが含まれています。
 > - `2026-12-24 09:16 (UTC+8)` — モデルのアップロード：kling-video-v4.5-preview
 > - `2026-12-23 18:18 (UTC+8)` — モデルのアップロード：pixverse-video-v7、新しいPix-GL-2グループ
-> - `2026-12-22 17:42 (UTC+8)` — 通知：公式のリスク管理により、Claude-Code-3グループは一時的にオフラインです。ユーザーにはClaude-Code-1およびClaude-Code-2グループの使用を推奨します。
-> - `2026-12-22 17:32 (UTC+8)` — モデルのアップロード：muse-video-2.0
 >
 > [RelayRouter ですべてのお知らせを見る →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

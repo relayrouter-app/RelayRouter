@@ -43,11 +43,11 @@
 >
 > RelayRouter 최신 공지 5개:
 >
+> - `2026-12-25 15:06 (UTC+8)` — 모델 출시: omni-1.2-flash; 새로운 그룹 Omni-Video-1上线
+> - `2026-12-25 11:44 (UTC+8)` — 모델 출시: doubao-seedance-2-6-flash-261215
 > - `2026-12-24 15:23 (UTC+8)` — 모델 하차: 공식적으로 하차된 모델 gpt-5.6-sol, gpt-5.6-terra와 관련된 Codex-Gpt-1, Codex-Gpt-2, Codex-Gpt-3 그룹
 > - `2026-12-24 09:16 (UTC+8)` — 모델 출시: kling-video-v4.5-preview
 > - `2026-12-23 18:18 (UTC+8)` — 모델 업로드: pixverse-video-v7, 새로운 Pix-GL-2 그룹 추가
-> - `2026-12-22 17:42 (UTC+8)` — 공지: 공식적인 리스크 관리로 인해 Claude-Code-3 그룹이 일시적으로 오프라인 상태입니다. 사용자에게 Claude-Code-1 및 Claude-Code-2 그룹 사용을 권장합니다.
-> - `2026-12-22 17:32 (UTC+8)` — 모델 출시: muse-video-2.0
 >
 > [RelayRouter에서 모든 공지 보기 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
