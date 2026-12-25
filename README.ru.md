@@ -43,11 +43,11 @@
 >
 > Последние объявления RelayRouter (5):
 >
+> - `2026-12-25 17:15 (UTC+8)` — Модель на платформе: kimi-k3.2-flash
 > - `2026-12-25 15:06 (UTC+8)` — Модель доступна: omni-1.2-flash; новая группа Omni-Video-1 запущена
 > - `2026-12-25 11:44 (UTC+8)` — Модель на платформе: doubao-seedance-2-6-flash-261215
 > - `2026-12-24 15:23 (UTC+8)` — Модель снята: синхронизация официального снятия модели gpt-5.6-sol, gpt-5.6-terra, затрагивает Codex-Gpt-1, Codex-Gpt-2, Codex-Gpt-3 группы
 > - `2026-12-24 09:16 (UTC+8)` — Модель на платформе: kling-video-v4.5-preview
-> - `2026-12-23 18:18 (UTC+8)` — Модель размещена: pixverse-video-v7, добавлена группа Pix-GL-2
 >
 > [Открыть RelayRouter и посмотреть все объявления →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
