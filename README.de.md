@@ -43,11 +43,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
+> - `2026-12-26 19:51 (UTC+8)` — Benachrichtigung: jev-1.13.0 ist aufgrund unzureichender Kapazität vorübergehend offline, Wiederherstellung folgt nach Benachrichtigung
 > - `2026-12-25 17:15 (UTC+8)` — Modellveröffentlichung: kimi-k3.2-flash
 > - `2026-12-25 15:06 (UTC+8)` — Modellveröffentlichung: omni-1.2-flash; neue Gruppe Omni-Video-1 online
 > - `2026-12-25 11:44 (UTC+8)` — Modellveröffentlichung: doubao-seedance-2-6-flash-261215
 > - `2026-12-24 15:23 (UTC+8)` — Modell entfernt: Offizielles Entfernen der Modelle gpt-5.6-sol, gpt-5.6-terra, betrifft Codex-Gpt-1, Codex-Gpt-2, Codex-Gpt-3 Gruppen
-> - `2026-12-24 09:16 (UTC+8)` — Modellveröffentlichung: kling-video-v4.5-vorschau
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

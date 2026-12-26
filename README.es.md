@@ -43,11 +43,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2026-12-26 19:51 (UTC+8)` — Notificación: jev-1.13.0 está temporalmente fuera de línea debido a la falta de capacidad, se restaurará en espera de notificación
 > - `2026-12-25 17:15 (UTC+8)` — Publicación del modelo: kimi-k3.2-flash
 > - `2026-12-25 15:06 (UTC+8)` — Modelo en línea: omni-1.2-flash; nuevo grupo Omni-Video-1 en línea
 > - `2026-12-25 11:44 (UTC+8)` — Modelo en línea: doubao-seedance-2-6-flash-261215
 > - `2026-12-24 15:23 (UTC+8)` — Modelo retirado: sincronización de modelos retirados oficialmente gpt-5.6-sol, gpt-5.6-terra, que involucra Codex-Gpt-1, Codex-Gpt-2, Codex-Gpt-3 grupos
-> - `2026-12-24 09:16 (UTC+8)` — Publicación del modelo: kling-video-v4.5-preview
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
