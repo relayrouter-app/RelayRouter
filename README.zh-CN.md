@@ -43,11 +43,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
-> - `2026-12-28 14:54 (UTC+8)` — 模型上架：seed-audio-1.0、doubao-seed-audio-1-5-261128
-> - `2026-12-28 01:14 (UTC+8)` — 模型上架：hy4.1-flash
-> - `2026-12-26 19:51 (UTC+8)` — 通知：jev-1.13.0因容量不足暂时下线，恢复等通知
+> - `2026-12-28 21:23 (UTC+8)` — 通知：模型 jev-1.14.0、jev-1.16.0 资源紧张，jev-1分组将暂时下架并进行维护，恢复时间另行通知。
 > - `2026-12-25 17:15 (UTC+8)` — 模型上架：kimi-k3.2-flash
 > - `2026-12-25 15:06 (UTC+8)` — 模型上架：omni-1.2-flash；新分组Omni-Video-1上线
+> - `2026-12-25 11:44 (UTC+8)` — 模型上架：doubao-seedance-2-6-flash-261215
+> - `2026-12-24 15:23 (UTC+8)` — 模型下架：同步官方下架模型 gpt-5.6-sol、gpt-5.6-terra，涉及Codex-Gpt-1、Codex-Gpt-2、Codex-Gpt-3分组
 >
 > [进入 RelayRouter 查看全部公告 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

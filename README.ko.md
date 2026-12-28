@@ -43,11 +43,11 @@
 >
 > RelayRouter 최신 공지 5개:
 >
-> - `2026-12-28 14:54 (UTC+8)` — 모델 출시: seed-audio-1.0, doubao-seed-audio-1-5-261128
-> - `2026-12-28 01:14 (UTC+8)` — 모델 출시: hy4.1-flash
-> - `2026-12-26 19:51 (UTC+8)` — 공지: jev-1.13.0은 용량 부족으로 인해 일시적으로 오프라인 상태입니다. 복구 일정은 추후 공지하겠습니다.
+> - `2026-12-28 21:23 (UTC+8)` — 공지: 모델 jev-1.14.0, jev-1.16.0 자원이 부족하여 jev-1 그룹이 일시적으로 중단되고 유지보수에 들어갑니다. 복구 시간은 추후 공지하겠습니다.
 > - `2026-12-25 17:15 (UTC+8)` — 모델 출시: kimi-k3.2-flash
 > - `2026-12-25 15:06 (UTC+8)` — 모델 출시: omni-1.2-flash; 새로운 그룹 Omni-Video-1上线
+> - `2026-12-25 11:44 (UTC+8)` — 모델 출시: doubao-seedance-2-6-flash-261215
+> - `2026-12-24 15:23 (UTC+8)` — 모델 하차: 공식적으로 하차된 모델 gpt-5.6-sol, gpt-5.6-terra와 관련된 Codex-Gpt-1, Codex-Gpt-2, Codex-Gpt-3 그룹
 >
 > [RelayRouter에서 모든 공지 보기 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
