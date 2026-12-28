@@ -43,11 +43,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2026-12-28 14:54 (UTC+8)` — Publicación del modelo: seed-audio-1.0, doubao-seed-audio-1-5-261128
 > - `2026-12-28 01:14 (UTC+8)` — Publicación del modelo: hy4.1-flash
 > - `2026-12-26 19:51 (UTC+8)` — Notificación: jev-1.13.0 está temporalmente fuera de línea debido a la falta de capacidad, se restaurará en espera de notificación
 > - `2026-12-25 17:15 (UTC+8)` — Publicación del modelo: kimi-k3.2-flash
 > - `2026-12-25 15:06 (UTC+8)` — Modelo en línea: omni-1.2-flash; nuevo grupo Omni-Video-1 en línea
-> - `2026-12-25 11:44 (UTC+8)` — Modelo en línea: doubao-seedance-2-6-flash-261215
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

@@ -43,11 +43,11 @@
 >
 > 5 pengumuman RelayRouter terbaru:
 >
+> - `2026-12-28 14:54 (UTC+8)` — Model Release: seed-audio-1.0, doubao-seed-audio-1-5-261128
 > - `2026-12-28 01:14 (UTC+8)` — Model Launch: hy4.1-flash
 > - `2026-12-26 19:51 (UTC+8)` — Notice: jev-1.13.0 is temporarily offline due to insufficient capacity, restoration will be notified later.
 > - `2026-12-25 17:15 (UTC+8)` — Model Launch: kimi-k3.2-flash
 > - `2026-12-25 15:06 (UTC+8)` — Model launch: omni-1.2-flash; new group Omni-Video-1 online
-> - `2026-12-25 11:44 (UTC+8)` — Model Launch: doubao-seedance-2-6-flash-261215
 >
 > _Sumber belum menyediakan terjemahan Bahasa Indonesia; pengumuman ditampilkan dalam bahasa Inggris._
 >
