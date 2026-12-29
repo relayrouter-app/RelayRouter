@@ -43,11 +43,11 @@
 >
 > 5 pengumuman RelayRouter terbaru:
 >
+> - `2026-12-29 10:23 (UTC+8)` — Model Launch: qwen-audio-3.1-asr-flash
 > - `2026-12-28 21:23 (UTC+8)` — Notice: Models jev-1.14.0 and jev-1.16.0 are experiencing resource constraints. The jev-1 group will be temporarily taken offline for maintenance, and the recovery time will be notified separately.
 > - `2026-12-25 17:15 (UTC+8)` — Model Launch: kimi-k3.2-flash
 > - `2026-12-25 15:06 (UTC+8)` — Model launch: omni-1.2-flash; new group Omni-Video-1 online
 > - `2026-12-25 11:44 (UTC+8)` — Model Launch: doubao-seedance-2-6-flash-261215
-> - `2026-12-24 15:23 (UTC+8)` — Model Unavailable: Officially removed models gpt-5.6-sol, gpt-5.6-terra, involving Codex-Gpt-1, Codex-Gpt-2, Codex-Gpt-3 groups
 >
 > _Sumber belum menyediakan terjemahan Bahasa Indonesia; pengumuman ditampilkan dalam bahasa Inggris._
 >
