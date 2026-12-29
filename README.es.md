@@ -43,11 +43,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2026-12-29 17:36 (UTC+8)` — Notificación: A partir del 01-01-2027, la promoción oficial termina, los siguientes modelos vuelven a su precio original: Gemini 3.6/3.7/3.8 Flash, 3.8 Flash TTS, jev-1.16.0. Después del 1 de enero, las llamadas se facturarán a los nuevos precios, por favor p…
 > - `2026-12-29 10:23 (UTC+8)` — Modelo en línea: qwen-audio-3.1-asr-flash
 > - `2026-12-28 21:23 (UTC+8)` — Notificación: los modelos jev-1.14.0 y jev-1.16.0 tienen recursos limitados, el grupo jev-1 será temporalmente retirado y estará en mantenimiento, el tiempo de recuperación se notificará más adelante.
 > - `2026-12-25 17:15 (UTC+8)` — Publicación del modelo: kimi-k3.2-flash
 > - `2026-12-25 15:06 (UTC+8)` — Modelo en línea: omni-1.2-flash; nuevo grupo Omni-Video-1 en línea
-> - `2026-12-25 11:44 (UTC+8)` — Modelo en línea: doubao-seedance-2-6-flash-261215
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
