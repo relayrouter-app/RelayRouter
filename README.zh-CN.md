@@ -43,11 +43,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-30 23:38 (UTC+8)` — 通知：由于 Codex-Gpt-1、Codex-Gpt-2、Codex-Gpt-3 分组资源不足，临时下架模型 gpt-6.1-terra 维护，后续资源充足再通知恢复。
 > - `2026-12-29 17:36 (UTC+8)` — 通知：2027-01-01 起，官方促销结束，以下模型恢复原价：Gemini 3.6/3.7/3.8 Flash、3.8 Flash TTS 、jev-1.16.0。1 月 1 日之后调用按新价格计费，请提前规划用量。 Gemini 3.6 Flash：输入 $0.75→$1.50，输出 $3.75→$7.50，缓存读取 $0.075→$0.15 Gemini 3.7 Flash：输入 $0.75→$1.50，输出 $3.75→$7.50，缓存读取 $0.075→$0.15 Gemini 3.8 Flash：输入…
 > - `2026-12-29 10:23 (UTC+8)` — 模型上架：qwen-audio-3.1-asr-flash
 > - `2026-12-28 21:23 (UTC+8)` — 通知：模型 jev-1.14.0、jev-1.16.0 资源紧张，jev-1分组将暂时下架并进行维护，恢复时间另行通知。
 > - `2026-12-25 17:15 (UTC+8)` — 模型上架：kimi-k3.2-flash
-> - `2026-12-25 15:06 (UTC+8)` — 模型上架：omni-1.2-flash；新分组Omni-Video-1上线
 >
 > [进入 RelayRouter 查看全部公告 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
