@@ -43,11 +43,11 @@
 >
 > 5 pengumuman RelayRouter terbaru:
 >
+> - `2026-12-31 15:39 (UTC+8)` — 🎆🎇 Notice: AI Coding Limited Time 7-Day Special Offer is here! Save up to 37% (approximately 6.3 discount) on designated GPT models, no coupon needed, just use the Key from the promotional group to activate. Ends December 31, 12:00 — January 7, 12:00 (GMT+8).…
 > - `2026-12-30 23:38 (UTC+8)` — Notice: Due to insufficient resources in Codex-Gpt-1, Codex-Gpt-2, and Codex-Gpt-3 groups, the model gpt-6.1-terra has been temporarily taken down for maintenance. We will notify you to restore it once resources are sufficient.
 > - `2026-12-29 17:36 (UTC+8)` — Notice: Starting from 2027-01-01, the official promotion ends, and the following models will return to their original prices: Gemini 3.6/3.7/3.8 Flash, 3.8 Flash TTS, jev-1.16.0. After January 1, billing will be based on the new prices, please plan your usage…
 > - `2026-12-29 10:23 (UTC+8)` — Model Launch: qwen-audio-3.1-asr-flash
 > - `2026-12-28 21:23 (UTC+8)` — Notice: Models jev-1.14.0 and jev-1.16.0 are experiencing resource constraints. The jev-1 group will be temporarily taken offline for maintenance, and the recovery time will be notified separately.
-> - `2026-12-25 17:15 (UTC+8)` — Model Launch: kimi-k3.2-flash
 >
 > _Sumber belum menyediakan terjemahan Bahasa Indonesia; pengumuman ditampilkan dalam bahasa Inggris._
 >

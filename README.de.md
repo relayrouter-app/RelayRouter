@@ -43,11 +43,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
+> - `2026-12-31 15:39 (UTC+8)` — 🎆🎇 Benachrichtigung: AI Coding zeitlich begrenztes Angebot von 7 Tagen! Bestimmte GPT-Modelle bis zu 37% sparen (ca. 6,3 Rabatt), keine Gutscheine erforderlich, einfach den Schlüssel der Aktionsgruppe verwenden. Gültig vom 31. Dezember 12:00 bis 7. Januar 12:…
 > - `2026-12-30 23:38 (UTC+8)` — Benachrichtigung: Aufgrund von Codex-Gpt-1, Codex-Gpt-2, Codex-Gpt-3 sind die Ressourcen der Gruppen unzureichend, das Modell gpt-6.1-terra wird vorübergehend ausgesetzt, und wir werden Sie benachrichtigen, sobald die Ressourcen wieder ausreichend sind.
 > - `2026-12-29 17:36 (UTC+8)` — Benachrichtigung: Ab dem 01.01.2027 endet die offizielle Promotion, die folgenden Modelle kehren zum ursprünglichen Preis zurück: Gemini 3.6/3.7/3.8 Flash, 3.8 Flash TTS, jev-1.16.0. Nach dem 1. Januar werden die Aufrufe zum neuen Preis abgerechnet, bitte pla…
 > - `2026-12-29 10:23 (UTC+8)` — Modellveröffentlichung: qwen-audio-3.1-asr-flash
 > - `2026-12-28 21:23 (UTC+8)` — Benachrichtigung: Die Modelle jev-1.14.0 und jev-1.16.0 sind ressourcenknapp. Die Gruppe jev-1 wird vorübergehend entfernt und gewartet. Die Wiederherstellungszeit wird gesondert mitgeteilt.
-> - `2026-12-25 17:15 (UTC+8)` — Modellveröffentlichung: kimi-k3.2-flash
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
