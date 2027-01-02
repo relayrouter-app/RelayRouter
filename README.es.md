@@ -43,11 +43,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2027-01-02 15:08 (UTC+8)` — Notificación: Kiro-Claude-1 mantenimiento de la línea, temporalmente fuera de servicio. Por favor, use primero Claude-Code-1, el precio unitario es aproximadamente el doble del original.
 > - `2026-12-31 15:39 (UTC+8)` — 🎆🎇 Notificación: ¡Oferta limitada de 7 días en AI Coding! Ahorra hasta un 37% en modelos GPT seleccionados (aproximadamente 6.3 de descuento), sin necesidad de cupones, solo usa la clave del grupo de la actividad para que sea efectiva. Del 31 de diciembre a l…
 > - `2026-12-30 23:38 (UTC+8)` — Notificación: Debido a la falta de recursos en los grupos Codex-Gpt-1, Codex-Gpt-2 y Codex-Gpt-3, el modelo gpt-6.1-terra ha sido retirado temporalmente para mantenimiento. Se notificará cuando haya suficientes recursos para su restauración.
 > - `2026-12-29 17:36 (UTC+8)` — Notificación: A partir del 01-01-2027, la promoción oficial termina, los siguientes modelos vuelven a su precio original: Gemini 3.6/3.7/3.8 Flash, 3.8 Flash TTS, jev-1.16.0. Después del 1 de enero, las llamadas se facturarán a los nuevos precios, por favor p…
 > - `2026-12-29 10:23 (UTC+8)` — Modelo en línea: qwen-audio-3.1-asr-flash
-> - `2026-12-28 21:23 (UTC+8)` — Notificación: los modelos jev-1.14.0 y jev-1.16.0 tienen recursos limitados, el grupo jev-1 será temporalmente retirado y estará en mantenimiento, el tiempo de recuperación se notificará más adelante.
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
